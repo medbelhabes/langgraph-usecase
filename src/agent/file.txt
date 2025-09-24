@@ -1,0 +1,5 @@
+Facture N°: 2024-0789
+Montant: 289.45 €
+RIB: FR76 3000 6000 0112 3456 7890 189
+Date d'échéance: 2024-08-15
+Client: M. Dupont
